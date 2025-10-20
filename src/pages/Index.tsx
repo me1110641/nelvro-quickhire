@@ -54,15 +54,15 @@ const Index = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div className="space-y-8">
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-                  Hire Top Developers in{" "}
+                  Hire the Best Pre Screened Developers in{" "}
                   <span className="bg-gradient-hero bg-clip-text text-transparent">3 Days</span>
                 </h1>
                 <p className="text-lg md:text-xl text-muted-foreground">
-                  Access our network of 1000+ pre-screened developers. Get the talent you need for your projects with our proven staff augmentation service.
+                  Access our network of 1000+ pre-screened developers who work full-time with you as your extended team. Get the talent you need for your projects with our proven staff augmentation service.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Link to="/contact">
-                    <Button variant="hero" size="xl">
+                    <Button variant="accent" size="xl">
                       Get Started <ArrowRight className="ml-2 h-5 w-5" />
                     </Button>
                   </Link>
@@ -126,8 +126,57 @@ const Index = () => {
           </div>
         </section>
 
-        {/* Tech Stacks Section */}
+        {/* Experience Levels Section */}
         <section className="py-16">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                All Experience <span className="bg-gradient-hero bg-clip-text text-transparent">Levels</span>
+              </h2>
+              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+                From junior developers to tech leads - we have the experience levels you need.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-16">
+              <Card className="border-2 hover:border-primary transition-all duration-300 hover:shadow-medium">
+                <CardContent className="p-6 text-center">
+                  <div className="text-2xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-2">
+                    2+ Years
+                  </div>
+                  <h3 className="text-xl font-semibold mb-2">SDE I</h3>
+                  <p className="text-muted-foreground">
+                    Junior developers ready to contribute to your projects with fresh skills and enthusiasm.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="border-2 hover:border-primary transition-all duration-300 hover:shadow-medium">
+                <CardContent className="p-6 text-center">
+                  <div className="text-2xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-2">
+                    5+ Years
+                  </div>
+                  <h3 className="text-xl font-semibold mb-2">SDE II / Senior</h3>
+                  <p className="text-muted-foreground">
+                    Experienced developers who can tackle complex challenges and mentor junior team members.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="border-2 hover:border-primary transition-all duration-300 hover:shadow-medium">
+                <CardContent className="p-6 text-center">
+                  <div className="text-2xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-2">
+                    10+ Years
+                  </div>
+                  <h3 className="text-xl font-semibold mb-2">Tech Lead</h3>
+                  <p className="text-muted-foreground">
+                    Seasoned leaders who can architect solutions and guide your entire development team.
+                  </p>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
+        {/* Tech Stacks Section */}
+        <section className="py-16 bg-gradient-subtle">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -159,7 +208,7 @@ const Index = () => {
         </section>
 
         {/* How It Works Section */}
-        <section className="py-16 bg-gradient-subtle">
+        <section className="py-16">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -173,8 +222,8 @@ const Index = () => {
               {[
                 { step: "1", title: "Share Requirements", description: "Tell us about your project and the developers you need." },
                 { step: "2", title: "Review Profiles", description: "We send you pre-screened developer profiles within 24 hours." },
-                { step: "3", title: "Interview (Max 2 Rounds)", description: "Interview candidates - most companies hire after just one round." },
-                { step: "4", title: "Start in 3 Days", description: "Your new developer joins your team and starts contributing immediately." },
+                { step: "3", title: "Interview", description: "Interview candidates - most companies hire after just one round." },
+                { step: "4", title: "Start in 3 Days", description: "Your new developer joins your team as your extended team and starts contributing immediately." },
               ].map((item, index) => (
                 <div key={index} className="text-center relative">
                   <div className="w-16 h-16 bg-gradient-accent rounded-full flex items-center justify-center text-2xl font-bold text-accent-foreground mx-auto mb-4 shadow-medium">
