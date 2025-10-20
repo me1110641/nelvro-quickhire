@@ -17,9 +17,9 @@ const Navbar = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border shadow-soft">
-      <div className="container mx-auto px-4">
-        <div className="flex justify-between items-center h-16">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-border">
+      <div className="container mx-auto px-6 lg:px-8">
+        <div className="flex justify-between items-center h-20">
           <Link to="/" className="flex items-center space-x-2">
             <span className="text-2xl font-bold bg-gradient-hero bg-clip-text text-transparent">
               Nelvro
@@ -27,20 +27,20 @@ const Navbar = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center gap-10">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
                 className={`text-sm font-medium transition-colors hover:text-primary ${
-                  isActive(link.path) ? "text-primary" : "text-muted-foreground"
+                  isActive(link.path) ? "text-primary" : "text-foreground"
                 }`}
               >
                 {link.name}
               </Link>
             ))}
             <Link to="/contact">
-              <Button variant="hero" size="default">Get Started</Button>
+              <Button variant="accent" size="default" className="px-6">Get Started</Button>
             </Link>
           </div>
 
@@ -56,21 +56,21 @@ const Navbar = () => {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden py-4 border-t border-border">
+          <div className="md:hidden py-6 border-t border-border">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
                 onClick={() => setIsOpen(false)}
-                className={`block py-2 text-sm font-medium ${
-                  isActive(link.path) ? "text-primary" : "text-muted-foreground"
+                className={`block py-3 text-base font-medium ${
+                  isActive(link.path) ? "text-primary" : "text-foreground"
                 }`}
               >
                 {link.name}
               </Link>
             ))}
             <Link to="/contact" onClick={() => setIsOpen(false)}>
-              <Button variant="hero" size="default" className="w-full mt-4">
+              <Button variant="accent" size="default" className="w-full mt-6">
                 Get Started
               </Button>
             </Link>
