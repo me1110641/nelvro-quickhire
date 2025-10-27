@@ -14,7 +14,7 @@ const Technologies = () => {
     {
       category: "Backend Development",
       icon: Database,
-      technologies: ["Java", "Python", "Node.js"],
+      technologies: ["Java", "Python", "Node.js", ".NET"],
       description: "Scalable server-side solutions with robust backend technologies.",
     },
     {
@@ -79,7 +79,7 @@ const Technologies = () => {
               Complete Technology Coverage
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-              {["React", "Angular", "Java", "Python", "Node.js", "Android", "iOS", "React Native", "Flutter"].map((tech, index) => (
+              {["React", "Angular", "Java", "Python", "Node.js", ".NET", "Android", "iOS", "React Native", "Flutter"].map((tech, index) => (
                 <div
                   key={index}
                   className="bg-white p-8 rounded-2xl border border-border hover:border-primary/50 transition-all duration-300 shadow-soft hover:shadow-medium"

@@ -70,27 +70,12 @@ const Contact = () => {
                 <CardContent className="p-8">
                   <div className="flex items-start space-x-5">
                     <div className="w-14 h-14 bg-gradient-hero rounded-2xl flex items-center justify-center flex-shrink-0">
-                      <Phone className="w-7 h-7 text-primary-foreground" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold mb-2 text-lg">Phone</h3>
-                      <p className="text-sm text-muted-foreground">+1 (555) 123-4567</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-
-              <Card className="border hover:border-primary/50 transition-all duration-300 bg-white">
-                <CardContent className="p-8">
-                  <div className="flex items-start space-x-5">
-                    <div className="w-14 h-14 bg-gradient-hero rounded-2xl flex items-center justify-center flex-shrink-0">
                       <MapPin className="w-7 h-7 text-primary-foreground" />
                     </div>
                     <div>
                       <h3 className="font-semibold mb-2 text-lg">Office</h3>
                       <p className="text-sm text-muted-foreground leading-relaxed">
-                        123 Tech Street<br />
-                        Silicon Valley, CA 94025
+                        Sector 44, Gurugram, India
                       </p>
                     </div>
                   </div>

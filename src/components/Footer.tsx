@@ -63,12 +63,8 @@ const Footer = () => {
                 <span>contact@nelvro.com</span>
               </li>
               <li className="flex items-start space-x-2 text-sm text-muted-foreground">
-                <Phone className="h-4 w-4 mt-0.5 flex-shrink-0" />
-                <span>+1 (555) 123-4567</span>
-              </li>
-              <li className="flex items-start space-x-2 text-sm text-muted-foreground">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
-                <span>123 Tech Street, Silicon Valley, CA</span>
+                <span>Sector 44, Gurugram, India</span>
               </li>
             </ul>
           </div>
