@@ -137,13 +137,13 @@ const Index = () => {
                 From junior developers to tech leads - we have the experience levels you need.
               </p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
               <Card className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
                 <CardContent className="p-10 text-center">
                   <div className="text-3xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-4">
-                    2+ Years
+                    1-3 Years
                   </div>
-                  <h3 className="text-xl font-semibold mb-4">SDE I</h3>
+                  <h3 className="text-xl font-semibold mb-4">SDE 1</h3>
                   <p className="text-muted-foreground leading-relaxed">
                     Junior developers ready to contribute to your projects with fresh skills and enthusiasm.
                   </p>
@@ -152,18 +152,29 @@ const Index = () => {
               <Card className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
                 <CardContent className="p-10 text-center">
                   <div className="text-3xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-4">
-                    5+ Years
+                    2-4 Years
                   </div>
-                  <h3 className="text-xl font-semibold mb-4">SDE II / Senior</h3>
+                  <h3 className="text-xl font-semibold mb-4">SDE 2</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Experienced developers who can tackle complex challenges and mentor junior team members.
+                    Mid-level developers who can handle complex tasks and deliver quality solutions.
                   </p>
                 </CardContent>
               </Card>
               <Card className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
                 <CardContent className="p-10 text-center">
                   <div className="text-3xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-4">
-                    10+ Years
+                    4-6 Years
+                  </div>
+                  <h3 className="text-xl font-semibold mb-4">SDE 3</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Senior developers who can tackle complex challenges and mentor junior team members.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
+                <CardContent className="p-10 text-center">
+                  <div className="text-3xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-4">
+                    6+ Years
                   </div>
                   <h3 className="text-xl font-semibold mb-4">Tech Lead</h3>
                   <p className="text-muted-foreground leading-relaxed">
