@@ -1,4 +1,4 @@
-import { ArrowRight, CheckCircle, Clock, Shield, Users, Zap } from "lucide-react";
+import { ArrowRight, Brain, Code, Users, Shield, Rocket, CheckCircle, Cpu, TestTube, Cog } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,39 +7,45 @@ import { Card, CardContent } from "@/components/ui/card";
 import heroImage from "@/assets/hero-tech.jpg";
 
 const Index = () => {
-  const benefits = [
-    {
-      icon: Clock,
-      title: "Hire in 3 Days",
-      description: "Get pre-screened developers from our network of 1000+ professionals in just 3 days.",
-    },
-    {
-      icon: Shield,
-      title: "7-Day Replacement Guarantee",
-      description: "Not satisfied? Get a replacement developer within 7 days, no questions asked.",
-    },
-    {
-      icon: Zap,
-      title: "Fast Interviews",
-      description: "Maximum 2 interview rounds. Most companies hire after just one round.",
-    },
+  const services = [
     {
       icon: Users,
-      title: "1000+ Developers",
-      description: "Access our extensive network of skilled developers across all major tech stacks.",
+      title: "Contract Developers",
+      description: "Pre-screened developers who integrate seamlessly with your team. Hire in 3 days with our staff augmentation service.",
+      link: "/hire-on-contract",
+    },
+    {
+      icon: Brain,
+      title: "Custom AI Development",
+      description: "Build intelligent solutions with our AI-native expertise. From machine learning models to generative AI applications.",
+      link: "/contact",
+    },
+    {
+      icon: Code,
+      title: "Custom Software Development",
+      description: "End-to-end product development from ideation to deployment. Web, mobile, and enterprise applications built to scale.",
+      link: "/contact",
+    },
+    {
+      icon: TestTube,
+      title: "QA Services",
+      description: "Comprehensive manual and automation testing. Ensure quality with our on-demand QA specialists.",
+      link: "/contact",
     },
   ];
 
-  const techStacks = [
-    { name: "React", category: "Frontend" },
-    { name: "Angular", category: "Frontend" },
-    { name: "Java", category: "Backend" },
-    { name: "Python", category: "Backend" },
-    { name: "Node.js", category: "Backend" },
-    { name: "Android", category: "Mobile" },
-    { name: "iOS", category: "Mobile" },
-    { name: "React Native", category: "Mobile" },
-    { name: "Flutter", category: "Mobile" },
+  const capabilities = [
+    { icon: Cpu, title: "AI & Machine Learning", description: "Custom AI models, LLMs, computer vision, and NLP solutions" },
+    { icon: Code, title: "Full-Stack Development", description: "React, Angular, Node.js, Python, Java, .NET, and more" },
+    { icon: Cog, title: "Cloud & DevOps", description: "AWS, Azure, GCP, Kubernetes, CI/CD pipelines" },
+    { icon: TestTube, title: "Quality Assurance", description: "Manual testing, automation frameworks, performance testing" },
+  ];
+
+  const stats = [
+    { value: "100+", label: "Projects Delivered" },
+    { value: "50+", label: "Happy Clients" },
+    { value: "1000+", label: "Developers Network" },
+    { value: "10+", label: "Years Experience" },
   ];
 
   return (
@@ -53,45 +59,35 @@ const Index = () => {
           <div className="container mx-auto px-6 lg:px-8 relative">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center max-w-7xl mx-auto">
               <div className="space-y-10">
+                <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">
+                  <Brain className="w-4 h-4" />
+                  AI-Native Technology Partner
+                </div>
                 <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.1] tracking-tight">
-                  Hire the Best Pre Screened Developers in{" "}
-                  <span className="bg-gradient-hero bg-clip-text text-transparent">3 Days</span>
+                  Transform Ideas into{" "}
+                  <span className="bg-gradient-hero bg-clip-text text-transparent">Intelligent Solutions</span>
                 </h1>
                 <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed">
-                  Access our network of 1000+ pre-screened developers who work full-time with you as your extended team. Get the talent you need for your projects with our proven staff augmentation service.
+                  Full-service IT partner delivering custom software, AI solutions, contract developers, and QA services. We build technology that drives business growth.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-5 pt-2">
                   <Link to="/contact">
                     <Button variant="accent" size="xl" className="text-lg px-8 py-6 h-auto">
-                      Get Started <ArrowRight className="ml-2 h-5 w-5" />
+                      Start Your Project <ArrowRight className="ml-2 h-5 w-5" />
                     </Button>
                   </Link>
-                  <Link to="/technologies">
+                  <Link to="/hire-on-contract">
                     <Button variant="outline" size="xl" className="text-lg px-8 py-6 h-auto">
-                      View Technologies
+                      Hire Developers
                     </Button>
                   </Link>
-                </div>
-                <div className="flex items-center gap-12 pt-6">
-                  <div>
-                    <div className="text-4xl font-bold bg-gradient-hero bg-clip-text text-transparent">1000+</div>
-                    <div className="text-sm text-muted-foreground font-medium mt-1">Developers</div>
-                  </div>
-                  <div>
-                    <div className="text-4xl font-bold bg-gradient-hero bg-clip-text text-transparent">3 Days</div>
-                    <div className="text-sm text-muted-foreground font-medium mt-1">Avg. Hire Time</div>
-                  </div>
-                  <div>
-                    <div className="text-4xl font-bold bg-gradient-hero bg-clip-text text-transparent">100%</div>
-                    <div className="text-sm text-muted-foreground font-medium mt-1">Pre-Screened</div>
-                  </div>
                 </div>
               </div>
               <div className="relative lg:pl-8">
                 <div className="absolute inset-0 bg-gradient-hero opacity-10 rounded-3xl blur-3xl"></div>
                 <img
                   src={heroImage}
-                  alt="Professional developers collaborating on technology projects"
+                  alt="Technology team building innovative solutions"
                   className="relative rounded-3xl shadow-strong w-full h-auto"
                 />
               </div>
@@ -99,26 +95,43 @@ const Index = () => {
           </div>
         </section>
 
-        {/* Benefits Section */}
-        <section className="py-24 md:py-32 bg-white">
+        {/* Stats Section */}
+        <section className="py-16 bg-gradient-hero">
+          <div className="container mx-auto px-6 lg:px-8">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+              {stats.map((stat, index) => (
+                <div key={index} className="text-center">
+                  <div className="text-4xl md:text-5xl font-bold text-primary-foreground mb-2">{stat.value}</div>
+                  <div className="text-primary-foreground/80 font-medium">{stat.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Services Section */}
+        <section id="services" className="py-24 md:py-32 bg-white">
           <div className="container mx-auto px-6 lg:px-8">
             <div className="text-center mb-16 max-w-3xl mx-auto">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
-                Why Choose <span className="bg-gradient-hero bg-clip-text text-transparent">Nelvro</span>
+                Our <span className="bg-gradient-hero bg-clip-text text-transparent">Services</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed">
-                We make hiring developers simple, fast, and risk-free with our proven process.
+                End-to-end technology solutions tailored to your business needs.
               </p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
-              {benefits.map((benefit, index) => (
-                <Card key={index} className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-gradient-subtle">
-                  <CardContent className="p-8 text-center">
-                    <div className="w-14 h-14 bg-gradient-hero rounded-2xl flex items-center justify-center mx-auto mb-5">
-                      <benefit.icon className="w-7 h-7 text-primary-foreground" />
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+              {services.map((service, index) => (
+                <Card key={index} className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-gradient-subtle group">
+                  <CardContent className="p-10">
+                    <div className="w-16 h-16 bg-gradient-hero rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                      <service.icon className="w-8 h-8 text-primary-foreground" />
                     </div>
-                    <h3 className="text-lg font-semibold mb-3">{benefit.title}</h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{benefit.description}</p>
+                    <h3 className="text-2xl font-semibold mb-4">{service.title}</h3>
+                    <p className="text-muted-foreground leading-relaxed mb-6">{service.description}</p>
+                    <Link to={service.link} className="inline-flex items-center text-primary font-medium hover:underline">
+                      Learn More <ArrowRight className="ml-2 h-4 w-4" />
+                    </Link>
                   </CardContent>
                 </Card>
               ))}
@@ -126,154 +139,87 @@ const Index = () => {
           </div>
         </section>
 
-        {/* Experience Levels Section */}
+        {/* Capabilities Section */}
         <section className="py-24 md:py-32 bg-gradient-subtle">
           <div className="container mx-auto px-6 lg:px-8">
             <div className="text-center mb-16 max-w-3xl mx-auto">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
-                All Experience <span className="bg-gradient-hero bg-clip-text text-transparent">Levels</span>
+                Technology <span className="bg-gradient-hero bg-clip-text text-transparent">Capabilities</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed">
-                From junior developers to tech leads - we have the experience levels you need.
+                Deep expertise across the modern technology stack with AI at our core.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
-              <Card className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
-                <CardContent className="p-10 text-center">
-                  <div className="text-3xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-4">
-                    1-3 Years
-                  </div>
-                  <h3 className="text-xl font-semibold mb-4">SDE 1</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Junior developers ready to contribute to your projects with fresh skills and enthusiasm.
-                  </p>
-                </CardContent>
-              </Card>
-              <Card className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
-                <CardContent className="p-10 text-center">
-                  <div className="text-3xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-4">
-                    2-4 Years
-                  </div>
-                  <h3 className="text-xl font-semibold mb-4">SDE 2</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Mid-level developers who can handle complex tasks and deliver quality solutions.
-                  </p>
-                </CardContent>
-              </Card>
-              <Card className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
-                <CardContent className="p-10 text-center">
-                  <div className="text-3xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-4">
-                    4-6 Years
-                  </div>
-                  <h3 className="text-xl font-semibold mb-4">SDE 3</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Senior developers who can tackle complex challenges and mentor junior team members.
-                  </p>
-                </CardContent>
-              </Card>
-              <Card className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
-                <CardContent className="p-10 text-center">
-                  <div className="text-3xl font-bold bg-gradient-accent bg-clip-text text-transparent mb-4">
-                    6+ Years
-                  </div>
-                  <h3 className="text-xl font-semibold mb-4">Tech Lead</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Seasoned leaders who can architect solutions and guide your entire development team.
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
-          </div>
-        </section>
-
-        {/* Tech Stacks Section */}
-        <section className="py-24 md:py-32 bg-white">
-          <div className="container mx-auto px-6 lg:px-8">
-            <div className="text-center mb-16 max-w-3xl mx-auto">
-              <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
-                Technologies We <span className="bg-gradient-hero bg-clip-text text-transparent">Cover</span>
-              </h2>
-              <p className="text-xl text-muted-foreground leading-relaxed">
-                From frontend to backend to mobile - we have developers skilled in all major technologies.
-              </p>
-            </div>
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 max-w-5xl mx-auto mb-12">
-              {techStacks.map((tech, index) => (
-                <div
-                  key={index}
-                  className="bg-gradient-subtle p-8 rounded-2xl border border-border hover:border-primary/50 transition-all duration-300 text-center shadow-soft hover:shadow-medium"
-                >
-                  <div className="font-semibold text-base mb-2">{tech.name}</div>
-                  <div className="text-xs text-muted-foreground font-medium">{tech.category}</div>
-                </div>
+              {capabilities.map((cap, index) => (
+                <Card key={index} className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-white">
+                  <CardContent className="p-8 text-center">
+                    <div className="w-14 h-14 bg-gradient-accent rounded-2xl flex items-center justify-center mx-auto mb-5">
+                      <cap.icon className="w-7 h-7 text-accent-foreground" />
+                    </div>
+                    <h3 className="text-lg font-semibold mb-3">{cap.title}</h3>
+                    <p className="text-muted-foreground text-sm leading-relaxed">{cap.description}</p>
+                  </CardContent>
+                </Card>
               ))}
             </div>
-            <div className="text-center">
+            <div className="text-center mt-12">
               <Link to="/technologies">
                 <Button variant="accent" size="lg" className="text-base px-8 py-6 h-auto">
-                  View All Technologies <ArrowRight className="ml-2 h-5 w-5" />
+                  Explore All Technologies <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
               </Link>
             </div>
           </div>
         </section>
 
-        {/* How It Works Section */}
-        <section className="py-24 md:py-32 bg-gradient-subtle">
-          <div className="container mx-auto px-6 lg:px-8">
-            <div className="text-center mb-16 max-w-3xl mx-auto">
-              <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
-                Simple <span className="bg-gradient-hero bg-clip-text text-transparent">Process</span>
-              </h2>
-              <p className="text-xl text-muted-foreground leading-relaxed">
-                Get started with our streamlined hiring process in just four easy steps.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 max-w-7xl mx-auto">
-              {[
-                { step: "1", title: "Share Requirements", description: "Tell us about your project and the developers you need." },
-                { step: "2", title: "Review Profiles", description: "We send you pre-screened developer profiles within 24 hours." },
-                { step: "3", title: "Interview", description: "Interview candidates - most companies hire after just one round." },
-                { step: "4", title: "Start in 3 Days", description: "Your new developer joins your team as your extended team and starts contributing immediately." },
-              ].map((item, index) => (
-                <div key={index} className="text-center relative">
-                  <div className="w-16 h-16 bg-gradient-accent rounded-full flex items-center justify-center text-2xl font-bold text-accent-foreground mx-auto mb-6 shadow-medium">
-                    {item.step}
-                  </div>
-                  <h3 className="text-xl font-semibold mb-4">{item.title}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{item.description}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Terms Section */}
+        {/* Why Nelvro Section */}
         <section className="py-24 md:py-32 bg-white">
           <div className="container mx-auto px-6 lg:px-8">
-            <div className="max-w-5xl mx-auto">
-              <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 tracking-tight">
-                Flexible <span className="bg-gradient-hero bg-clip-text text-transparent">Terms</span>
-              </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <Card className="border hover:border-primary/50 transition-all duration-300 bg-gradient-subtle">
-                  <CardContent className="p-10">
-                    <CheckCircle className="h-10 w-10 text-accent mb-6" />
-                    <h3 className="text-xl font-semibold mb-4">30-Day Notice Period</h3>
-                    <p className="text-muted-foreground leading-relaxed">
-                      End contracts with just 30 days written notice. Complete flexibility for your needs.
-                    </p>
-                  </CardContent>
-                </Card>
-                <Card className="border hover:border-primary/50 transition-all duration-300 bg-gradient-subtle">
-                  <CardContent className="p-10">
-                    <CheckCircle className="h-10 w-10 text-accent mb-6" />
-                    <h3 className="text-xl font-semibold mb-4">Simple Payment Terms</h3>
-                    <p className="text-muted-foreground leading-relaxed">
-                      We invoice in advance. Payment cleared within 30 days by end of month.
-                    </p>
-                  </CardContent>
-                </Card>
+            <div className="max-w-6xl mx-auto">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                  <h2 className="text-4xl md:text-5xl font-bold mb-8 tracking-tight">
+                    Why Partner with{" "}
+                    <span className="bg-gradient-hero bg-clip-text text-transparent">Nelvro</span>
+                  </h2>
+                  <div className="space-y-6">
+                    {[
+                      { title: "AI-Native Approach", description: "We integrate AI into every solution, ensuring your technology stays ahead of the curve." },
+                      { title: "Flexible Engagement", description: "From dedicated teams to project-based work - choose what works best for you." },
+                      { title: "Quality Assured", description: "Rigorous testing and QA processes ensure your product works flawlessly." },
+                      { title: "End-to-End Delivery", description: "From concept to deployment and beyond - we're your complete technology partner." },
+                    ].map((item, index) => (
+                      <div key={index} className="flex gap-4">
+                        <CheckCircle className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
+                        <div>
+                          <h3 className="font-semibold text-lg mb-1">{item.title}</h3>
+                          <p className="text-muted-foreground">{item.description}</p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                <div className="space-y-6">
+                  <Card className="border bg-gradient-subtle">
+                    <CardContent className="p-8">
+                      <Shield className="w-10 h-10 text-primary mb-4" />
+                      <h3 className="text-xl font-semibold mb-3">Trusted by 50+ Companies</h3>
+                      <p className="text-muted-foreground leading-relaxed">
+                        From startups to enterprises, businesses trust Nelvro to deliver reliable technology solutions that scale.
+                      </p>
+                    </CardContent>
+                  </Card>
+                  <Card className="border bg-gradient-subtle">
+                    <CardContent className="p-8">
+                      <Rocket className="w-10 h-10 text-primary mb-4" />
+                      <h3 className="text-xl font-semibold mb-3">Fast Time to Market</h3>
+                      <p className="text-muted-foreground leading-relaxed">
+                        Agile development practices and ready talent pool ensure your projects launch on time, every time.
+                      </p>
+                    </CardContent>
+                  </Card>
+                </div>
               </div>
             </div>
           </div>
@@ -283,16 +229,23 @@ const Index = () => {
         <section className="py-24 md:py-32 bg-gradient-hero">
           <div className="container mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-primary-foreground mb-8 tracking-tight max-w-3xl mx-auto">
-              Ready to Build Your Team?
+              Ready to Build Something Amazing?
             </h2>
             <p className="text-xl text-primary-foreground/90 mb-10 max-w-2xl mx-auto leading-relaxed">
-              Join hundreds of companies who trust Nelvro for their development needs.
+              Let's discuss how Nelvro can help transform your ideas into powerful, intelligent solutions.
             </p>
-            <Link to="/contact">
-              <Button variant="accent" size="xl" className="shadow-strong text-lg px-10 py-7 h-auto">
-                Get Started Today <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-5 justify-center">
+              <Link to="/contact">
+                <Button variant="accent" size="xl" className="shadow-strong text-lg px-10 py-7 h-auto">
+                  Start Your Project <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+              </Link>
+              <Link to="/case-studies">
+                <Button variant="outline" size="xl" className="text-lg px-10 py-7 h-auto bg-transparent border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10">
+                  View Case Studies
+                </Button>
+              </Link>
+            </div>
           </div>
         </section>
       </main>
