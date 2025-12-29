@@ -128,10 +128,7 @@ const Index = () => {
                       <service.icon className="w-8 h-8 text-primary-foreground" />
                     </div>
                     <h3 className="text-2xl font-semibold mb-4">{service.title}</h3>
-                    <p className="text-muted-foreground leading-relaxed mb-6">{service.description}</p>
-                    <Link to={service.link} className="inline-flex items-center text-primary font-medium hover:underline">
-                      Learn More <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
+                    <p className="text-muted-foreground leading-relaxed">{service.description}</p>
                   </CardContent>
                 </Card>
               ))}

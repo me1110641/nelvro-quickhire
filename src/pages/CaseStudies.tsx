@@ -17,7 +17,7 @@ const CaseStudies = () => {
       ],
       metrics: {
         developers: "10",
-        timeframe: "3 days",
+        timeframe: "Within a week",
         retention: "100%",
       },
     },
@@ -33,7 +33,7 @@ const CaseStudies = () => {
       ],
       metrics: {
         developers: "6",
-        timeframe: "2 days",
+        timeframe: "Within a week",
         retention: "100%",
       },
     },
@@ -49,7 +49,7 @@ const CaseStudies = () => {
       ],
       metrics: {
         developers: "8",
-        timeframe: "3 days",
+        timeframe: "Within a week",
         retention: "87.5%",
       },
     },
