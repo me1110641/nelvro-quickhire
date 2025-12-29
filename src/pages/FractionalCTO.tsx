@@ -1,4 +1,4 @@
-import { ArrowRight, Brain, Shield, TrendingUp, Users, CheckCircle, Lightbulb, Target, Rocket } from "lucide-react";
+import { ArrowRight, Brain, Shield, TrendingUp, Users, CheckCircle, Lightbulb, Target, Rocket, Briefcase, User } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -63,6 +63,27 @@ const FractionalCTO = () => {
     },
   ];
 
+  const ctoProfiles = [
+    {
+      name: "Rahul",
+      experience: "10+ years",
+      specialty: "FinTech",
+      description: "Built payment platforms serving 1M+ users. Expert in banking integrations, compliance, and secure financial systems.",
+    },
+    {
+      name: "Priya",
+      experience: "10+ years",
+      specialty: "Healthcare",
+      description: "Led technology for health platforms with 1M+ users. Specializes in HIPAA compliance, telemedicine, and health data systems.",
+    },
+    {
+      name: "Amit",
+      experience: "10+ years",
+      specialty: "AI & Machine Learning",
+      description: "Architected AI-powered platforms reaching 1M+ users. Deep expertise in LLMs, computer vision, and intelligent automation.",
+    },
+  ];
+
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
@@ -115,7 +136,51 @@ const FractionalCTO = () => {
           </div>
         </section>
 
-        {/* Services Section */}
+        {/* CTO Network Section */}
+        <section className="bg-white py-24 md:py-32">
+          <div className="container mx-auto px-6 lg:px-8">
+            <div className="text-center mb-16 max-w-3xl mx-auto">
+              <div className="inline-flex items-center gap-2 bg-accent/10 text-accent px-4 py-2 rounded-full text-sm font-medium mb-6">
+                <Briefcase className="w-4 h-4" />
+                100+ CTOs on Our Platform
+              </div>
+              <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
+                Meet Our <span className="bg-gradient-hero bg-clip-text text-transparent">CTO Network</span>
+              </h2>
+              <p className="text-xl text-muted-foreground leading-relaxed">
+                Experienced technology leaders ready to guide your business across industries.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+              {ctoProfiles.map((cto, index) => (
+                <Card key={index} className="border hover:border-primary/50 transition-all duration-300 hover:shadow-medium bg-gradient-subtle">
+                  <CardContent className="p-8">
+                    <div className="w-16 h-16 bg-gradient-hero rounded-full flex items-center justify-center mb-6 mx-auto">
+                      <User className="w-8 h-8 text-primary-foreground" />
+                    </div>
+                    <div className="text-center mb-6">
+                      <h3 className="text-xl font-bold mb-1">{cto.name}</h3>
+                      <span className="text-sm text-primary font-medium">{cto.specialty}</span>
+                    </div>
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-2 justify-center">
+                        <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium">
+                          {cto.experience}
+                        </span>
+                        <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm font-medium">
+                          1M+ Users
+                        </span>
+                      </div>
+                      <p className="text-muted-foreground text-sm leading-relaxed text-center">
+                        {cto.description}
+                      </p>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
         <section className="bg-gradient-subtle py-24 md:py-32">
           <div className="container mx-auto px-6 lg:px-8">
             <div className="max-w-6xl mx-auto">
