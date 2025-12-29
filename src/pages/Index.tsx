@@ -1,4 +1,4 @@
-import { ArrowRight, Brain, Code, Users, Shield, Rocket, CheckCircle, Cpu, TestTube, Cog } from "lucide-react";
+import { ArrowRight, Brain, Code, Users, Shield, Rocket, CheckCircle, Cpu, TestTube, Cog, Crown } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -214,6 +214,68 @@ const Index = () => {
                       <p className="text-muted-foreground leading-relaxed">
                         Agile development practices and ready talent pool ensure your projects launch on time, every time.
                       </p>
+                    </CardContent>
+                  </Card>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Fractional CTO Section */}
+        <section className="py-24 md:py-32 bg-gradient-subtle">
+          <div className="container mx-auto px-6 lg:px-8">
+            <div className="max-w-6xl mx-auto">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                  <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6">
+                    <Crown className="w-4 h-4" />
+                    Executive Leadership
+                  </div>
+                  <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
+                    Hire a{" "}
+                    <span className="bg-gradient-hero bg-clip-text text-transparent">Fractional CTO</span>
+                  </h2>
+                  <p className="text-xl text-muted-foreground leading-relaxed mb-8">
+                    Get experienced technology leadership on-demand. Strategic guidance, technical expertise, 
+                    and team development without the full-time executive cost.
+                  </p>
+                  <div className="space-y-4 mb-8">
+                    {[
+                      "Technology strategy and roadmap",
+                      "Architecture and technical decisions",
+                      "Team hiring and mentorship",
+                      "AI transformation initiatives",
+                    ].map((item, index) => (
+                      <div key={index} className="flex items-center gap-3">
+                        <CheckCircle className="w-5 h-5 text-accent flex-shrink-0" />
+                        <span className="text-foreground">{item}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <Link to="/fractional-cto">
+                    <Button variant="accent" size="lg" className="text-base px-8 py-6 h-auto">
+                      Learn More <ArrowRight className="ml-2 h-5 w-5" />
+                    </Button>
+                  </Link>
+                </div>
+                <div className="relative">
+                  <Card className="border bg-white shadow-medium">
+                    <CardContent className="p-10">
+                      <Crown className="w-12 h-12 text-primary mb-6" />
+                      <h3 className="text-2xl font-bold mb-4">Perfect For</h3>
+                      <div className="space-y-4">
+                        {[
+                          { title: "Startups", desc: "Need technical leadership without full-time cost" },
+                          { title: "Growing Businesses", desc: "Scaling technology with strategic guidance" },
+                          { title: "Non-Tech Founders", desc: "Build your vision with a technical partner" },
+                        ].map((item, index) => (
+                          <div key={index} className="border-l-4 border-primary pl-4">
+                            <h4 className="font-semibold">{item.title}</h4>
+                            <p className="text-sm text-muted-foreground">{item.desc}</p>
+                          </div>
+                        ))}
+                      </div>
                     </CardContent>
                   </Card>
                 </div>
