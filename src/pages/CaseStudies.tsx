@@ -6,52 +6,49 @@ import { Card, CardContent } from "@/components/ui/card";
 const CaseStudies = () => {
   const caseStudies = [
     {
-      title: "FinTech Startup Scales Development Team",
-      client: "TechPay Solutions",
-      challenge: "Needed to scale their development team by 10 developers in 2 weeks for a critical product launch.",
-      solution: "Provided 10 pre-screened full-stack developers (React + Node.js) within 3 days. Team integrated seamlessly with existing processes.",
+      title: "Fixed Deposit Platform & Banking Integrations",
+      challenge: "A financial platform needed a scalable core system to process millions of daily data points and connect reliably with multiple banks.",
+      solution: "Designed the fixed-deposit platform and led a five-person cross-functional engineering pod. Built bank API integrations, abstract data models, schema parsers, and secure SSO.",
       results: [
-        "Product launched on schedule",
-        "30% reduction in hiring time",
-        "Zero onboarding delays",
+        "Supported millions of daily data points",
+        "Integrated major banking APIs with encrypted data sharing",
+        "Automated platform metrics for business insights",
       ],
-      metrics: {
-        developers: "10",
-        timeframe: "Within a week",
-        retention: "100%",
-      },
+      metrics: [
+        { icon: TrendingUp, value: "Millions", label: "Daily data points" },
+        { icon: Users, value: "5", label: "Cross-functional engineers" },
+        { icon: CheckCircle, value: "Within a week", label: "Hiring timeframe" },
+      ],
     },
     {
-      title: "E-commerce Platform Mobile Expansion",
-      client: "ShopGlobal Inc.",
-      challenge: "Required mobile developers to build iOS and Android apps simultaneously while maintaining quality standards.",
-      solution: "Deployed 6 mobile developers (3 iOS, 3 Android) with e-commerce experience. All developers had previous retail platform experience.",
+      title: "B2B Social Commerce Engine",
+      challenge: "A B2B commerce product needed to generate feeds at scale while keeping data processing efficient and infrastructure spend in check.",
+      solution: "Built the platform from the ground up, with feed-generation algorithms, caching layers, and distributed processing jobs.",
       results: [
-        "Both apps launched within 4 months",
-        "4.8+ star rating on app stores",
-        "50% faster than in-house timeline",
+        "Reduced infrastructure costs by 40%",
+        "Added high-performance feed generation and caching",
+        "Enabled distributed processing for platform workloads",
       ],
-      metrics: {
-        developers: "6",
-        timeframe: "Within a week",
-        retention: "100%",
-      },
+      metrics: [
+        { icon: TrendingUp, value: "40%", label: "Lower infrastructure costs" },
+        { icon: Users, value: "0 to 1", label: "Platform build" },
+        { icon: CheckCircle, value: "Within a week", label: "Hiring timeframe" },
+      ],
     },
     {
-      title: "Enterprise Migration to Microservices",
-      client: "GlobalCorp Industries",
-      challenge: "Legacy system migration requiring specialized Java and Python developers with microservices architecture experience.",
-      solution: "Assembled a team of 8 senior backend developers with proven migration experience. Implemented agile practices and knowledge transfer.",
+      title: "Multi-terabyte Data Migration & Notifications",
+      challenge: "A financial platform needed to move a large NoSQL data estate to PostgreSQL while maintaining reliable data quality and business notifications.",
+      solution: "Planned resilient schemas and indexing, added automated validation with Spark and Pandas, and developed v2 APIs and an event-driven notification system.",
       results: [
-        "Migration completed 2 months ahead of schedule",
-        "Zero downtime during transition",
-        "20% improvement in system performance",
+        "Migrated multi-terabyte datasets from NoSQL to PostgreSQL",
+        "Added automated data validation and resilient indexing",
+        "Improved message delivery reliability with webhooks and AWS SQS",
       ],
-      metrics: {
-        developers: "8",
-        timeframe: "Within a week",
-        retention: "87.5%",
-      },
+      metrics: [
+        { icon: TrendingUp, value: "Multi-terabyte", label: "Data migration" },
+        { icon: Users, value: "PostgreSQL", label: "Target database" },
+        { icon: CheckCircle, value: "Within a week", label: "Hiring timeframe" },
+      ],
     },
   ];
 
@@ -110,23 +107,17 @@ const CaseStudies = () => {
 
                     {/* Metrics Sidebar */}
                     <div className="space-y-6">
-                      <div className="bg-gradient-subtle p-8 rounded-2xl border border-border">
-                        <Users className="h-10 w-10 text-primary mb-4" />
-                        <div className="text-4xl font-bold mb-2">{study.metrics.developers}</div>
-                        <div className="text-sm text-muted-foreground font-medium">Developers Deployed</div>
-                      </div>
-                      
-                      <div className="bg-gradient-subtle p-8 rounded-2xl border border-border">
-                        <TrendingUp className="h-10 w-10 text-accent mb-4" />
-                        <div className="text-4xl font-bold mb-2">{study.metrics.timeframe}</div>
-                        <div className="text-sm text-muted-foreground font-medium">Hiring Timeframe</div>
-                      </div>
-                      
-                      <div className="bg-gradient-subtle p-8 rounded-2xl border border-border">
-                        <CheckCircle className="h-10 w-10 text-accent mb-4" />
-                        <div className="text-4xl font-bold mb-2">{study.metrics.retention}</div>
-                        <div className="text-sm text-muted-foreground font-medium">Retention Rate</div>
-                      </div>
+                      {study.metrics.map((metric, metricIndex) => {
+                        const Icon = metric.icon;
+
+                        return (
+                          <div key={metric.label} className="bg-gradient-subtle p-8 rounded-2xl border border-border">
+                            <Icon className={`h-10 w-10 mb-4 ${metricIndex === 0 ? "text-primary" : "text-accent"}`} />
+                            <div className="text-4xl font-bold mb-2">{metric.value}</div>
+                            <div className="text-sm text-muted-foreground font-medium">{metric.label}</div>
+                          </div>
+                        );
+                      })}
                     </div>
                   </div>
                 </CardContent>
