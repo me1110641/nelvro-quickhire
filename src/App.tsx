@@ -9,6 +9,7 @@ import CaseStudies from "./pages/CaseStudies";
 import Contact from "./pages/Contact";
 import HireOnContract from "./pages/HireOnContract";
 import FractionalCTO from "./pages/FractionalCTO";
+import About from "./pages/About";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -23,6 +24,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/hire-on-contract" element={<HireOnContract />} />
           <Route path="/fractional-cto" element={<FractionalCTO />} />
+          <Route path="/about-us" element={<About />} />
           <Route path="/technologies" element={<Technologies />} />
           <Route path="/case-studies" element={<CaseStudies />} />
           <Route path="/contact" element={<Contact />} />

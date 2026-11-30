@@ -120,16 +120,16 @@ const About = () => {
       <Navbar />
       <main className="flex-1 pt-20">
         <section className="border-b border-border bg-background">
-          <div className="container mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 py-16 md:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:px-8 lg:py-24">
+          <div className="container mx-auto grid max-w-7xl grid-cols-1 items-center gap-6 px-6 py-10 md:gap-12 md:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:px-8 lg:py-24">
             <div className="max-w-2xl">
               <SectionLabel>About Nelvro</SectionLabel>
-              <h1 className="max-w-xl text-4xl font-medium leading-tight tracking-normal text-foreground md:text-5xl">
+              <h1 className="max-w-xl text-2xl font-medium leading-tight tracking-normal text-foreground md:text-5xl">
                 Building for a world where intelligence is fundamental.
               </h1>
-              <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted-foreground">
+              <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground md:mt-7 md:text-lg">
                 Nelvro is an AI-native digital transformation and engineering company bringing together artificial intelligence, business understanding and exceptional engineering talent to help organizations build for the future.
               </p>
-              <p className="mt-4 max-w-xl leading-relaxed text-muted-foreground">
+              <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground md:mt-4 md:text-base">
                 We believe technology should do more than support businesses. It should fundamentally improve how they operate, innovate and grow.
               </p>
             </div>
@@ -137,40 +137,40 @@ const About = () => {
             <div
               role="img"
               aria-label="Business understanding, artificial intelligence and engineering converge to create better business outcomes"
-              className="relative mx-auto w-full max-w-[500px] overflow-hidden border border-border bg-secondary/30 p-5 sm:p-8"
+              className="relative mx-auto w-full max-w-[500px] overflow-hidden border border-border bg-secondary/30 p-3 sm:p-8"
             >
               <div className="flex items-center justify-between border-b border-border pb-4">
                 <span className="text-xs font-semibold uppercase tracking-normal text-muted-foreground">From insight to impact</span>
                 <span className="font-mono text-xs text-primary">N / 01</span>
               </div>
-              <div className="relative grid grid-cols-[1fr_auto_1fr] items-center gap-2 py-10 sm:gap-4 sm:py-14">
-                <div className="space-y-3">
-                  <div className="border border-border bg-background p-3 sm:p-4">
+              <div className="relative grid grid-cols-[1fr_auto_1fr] items-center gap-2 py-3 sm:gap-4 sm:py-14">
+                <div className="space-y-2 sm:space-y-3">
+                  <div className="border border-border bg-background p-2.5 sm:p-4">
                     <span className="block font-mono text-xs text-primary">01</span>
-                    <span className="mt-2 block text-sm font-medium text-foreground">Business context</span>
-                    <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">People · needs · goals</span>
+                    <span className="mt-1.5 block text-sm font-medium text-foreground sm:mt-2">Business context</span>
+                    <span className="mt-1 hidden text-xs leading-relaxed text-muted-foreground sm:block">People · needs · goals</span>
                   </div>
-                  <div className="border border-border bg-background p-3 sm:p-4">
+                  <div className="hidden border border-border bg-background p-2.5 sm:block sm:p-4">
                     <span className="block font-mono text-xs text-accent">02</span>
-                    <span className="mt-2 block text-sm font-medium text-foreground">Human insight</span>
-                    <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">Judgment · creativity</span>
+                    <span className="mt-1.5 block text-sm font-medium text-foreground sm:mt-2">Human insight</span>
+                    <span className="mt-1 hidden text-xs leading-relaxed text-muted-foreground sm:block">Judgment · creativity</span>
                   </div>
                 </div>
                 <div className="flex flex-col items-center gap-2 text-primary" aria-hidden="true">
                   <span className="h-px w-4 bg-primary/50 sm:w-7" />
-                  <span className="h-9 w-9 border border-primary/40 bg-primary/10 sm:h-12 sm:w-12" />
+                  <span className="h-8 w-8 border border-primary/40 bg-primary/10 sm:h-12 sm:w-12" />
                   <span className="h-px w-4 bg-primary/50 sm:w-7" />
                 </div>
-                <div className="space-y-3">
-                  <div className="border border-primary/30 bg-primary/5 p-3 sm:p-4">
+                <div className="space-y-2 sm:space-y-3">
+                  <div className="border border-primary/30 bg-primary/5 p-2.5 sm:p-4">
                     <span className="block font-mono text-xs text-primary">03</span>
-                    <span className="mt-2 block text-sm font-medium text-foreground">Intelligence</span>
-                    <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">AI · automation</span>
+                    <span className="mt-1.5 block text-sm font-medium text-foreground sm:mt-2">Intelligence</span>
+                    <span className="mt-1 hidden text-xs leading-relaxed text-muted-foreground sm:block">AI · automation</span>
                   </div>
-                  <div className="border border-border bg-background p-3 sm:p-4">
+                  <div className="hidden border border-border bg-background p-2.5 sm:block sm:p-4">
                     <span className="block font-mono text-xs text-accent">04</span>
-                    <span className="mt-2 block text-sm font-medium text-foreground">Engineering</span>
-                    <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">Systems · delivery</span>
+                    <span className="mt-1.5 block text-sm font-medium text-foreground sm:mt-2">Engineering</span>
+                    <span className="mt-1 hidden text-xs leading-relaxed text-muted-foreground sm:block">Systems · delivery</span>
                   </div>
                 </div>
               </div>
